@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estructura de un Ensayo - Laura Ramírez </title> 
+    <style>
+        :root {
+            --morado-principal: #6a1b9a;
+            --morado-oscuro: #4a148c;
+            --morado-claro: #9c27b0;
+            --blanco: #ffffff;
+            --texto: #444444;
+            --borde: #e1bee7;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: var(--morado-principal);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .contenedor-principal {
+            background-color: var(--blanco);
+            width: 100%;
+            max-width: 850px;
+            border-radius: 25px;
+            padding: 50px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 20px;
+        }
+
+        h1 {
+            color: var(--morado-oscuro);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin: 0;
+            font-size: 2rem;
+        }
+
+        .nombre-estudiante {
+            color: var(--morado-claro);
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-top: 10px;
+        }
+
+         h2 {
+            color: var(--morado-claro);
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-top: 10px;
+        }
+
+       
+        details {
+            border: 2px solid var(--borde);
+            border-radius: 15px;
+            margin-bottom: 15px;
+            transition: all 0.3s ease;
+        }
+
+        details[open] {
+            border-color: var(--morado-claro);
+            box-shadow: 0 5px 15px rgba(156, 39, 176, 0.1);
+        }
+
+        summary {
+            padding: 20px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: var(--morado-oscuro);
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            align-items: center;
+            outline: none;
+        }
+
+       
+        summary::before {
+            content: '☀️';
+            margin-right: 15px;
+            font-size: 1.1rem;
+        }
+
+        .contenido {
+            padding: 0 25px 25px 55px;
+            color: var(--texto);
+            line-height: 1.8;
+            font-size: 1.05rem;
+            text-align: justify;
+        }
+
+        .highlight {
+            background-color: var(--morado-claro);
+            color: white;
+            padding: 3px 12px;
+            border-radius: 20px;
+            font-weight: 500;
+            display: inline-block;
+        }
+
+      
+        details[open] .contenido {
+            animation: slideDown 0.4s ease-out;
+        }
+
+        @keyframes slideDown {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+<div class="contenedor-principal">
+    <header>
+        <h1>Estructura de un Ensayo</h1>
+        <h2>Habilidades Comunicativas</h2>
+        <div class="nombre-estudiante">Laura Ramírez y Dayanna Peña</div>
+        
+    </header>
+
+    
+    <details>
+        <summary>Introducción</summary>
+        <div class="contenido">
+            Representa la apertura del texto donde se contextualiza el tema de estudio. Su función primordial es presentar la <span class="highlight">tesis</span>, la cual constituye la postura central o proposición argumentativa que el autor se propone sustentar.
+        </div>
+    </details>
+
+   
+    <details>
+        <summary>Desarrollo</summary>
+        <div class="contenido">
+            Constituye el eje central del trabajo. En esta fase, se despliegan de manera sistemática los <span class="highlight">argumentos</span> y evidencias empíricas o teóricas necesarias para validar la tesis inicial, articulando ideas de forma lógica y cohesiva.
+        </div>
+    </details>
+
+   
+    <details>
+        <summary>Conclusión</summary>
+        <div class="contenido">
+            Fase de cierre donde se sintetizan los hallazgos principales y se ofrece una <span class="highlight">reflexión final</span>. No es una repetición, sino una reafirmación del propósito del ensayo que permite consolidar la postura del autor.
+        </div>
+    </details>
+
+    
+    <details>
+        <summary>Bibliografía</summary>
+        <div class="contenido">
+            Corresponde al inventario detallado de las <span class="highlight">fuentes consultadas</span> durante la investigación. Es un requisito ético y académico fundamental para otorgar el crédito correspondiente a los autores originales y fundamentar el rigor científico.
+        </div>
+    </details>
+</div>
+
+</body>
+</html>
